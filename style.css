@@ -1,0 +1,26 @@
+input {
+    display: block;
+    margin-bottom: 10px;
+    padding: 6px;
+    width: 250px;
+}
+
+small {
+    color: red;
+    visibility: hidden;
+}
+
+.success {
+    border: 2px solid green;
+}
+
+.error {
+    border: 2px solid red;
+}
+
+.output{
+    width: 450px;
+    height: 350px;
+    border: 2px solid green;
+    margin-top: 10px;
+}
